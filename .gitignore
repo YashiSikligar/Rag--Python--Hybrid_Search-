@@ -1,0 +1,35 @@
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data files (optional - remove if you want to upload sample data)
+# data/*.pdf
+
+# FAISS index (if you save later)
+*.index
+
+# NLTK data (optional if downloaded locally)
+nltk_data/

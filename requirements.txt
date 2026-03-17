@@ -1,0 +1,24 @@
+
+
+# Core
+python-dotenv>=1.0.0
+
+# LLM
+openai==1.40.0
+httpx>=0.28.0
+
+# Embeddings
+sentence-transformers>=2.6.0
+torch>=2.0.0
+
+# Retrieval
+faiss-cpu>=1.8.0
+rank-bm25>=0.2.2
+
+# NLP
+nltk>=3.8.1
+huggingface-hub>=0.20.0
+tokenizers>=0.15.0
+
+# PDF
+PyMuPDF
